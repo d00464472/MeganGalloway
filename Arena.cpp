@@ -693,7 +693,7 @@ void Arena::run_game()
         std::cout << std::flush;
 
         std::this_thread::sleep_for(
-            std::chrono::milliseconds(1500));
+            std::chrono::milliseconds(500));
     }
 
     std::cout << "\n========== Game Over ==========\n";
